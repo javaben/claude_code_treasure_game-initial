@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "PowerShell(& 'C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe' --version)",
+      "PowerShell(& 'C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe' auth status)",
+      "Bash(git config *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
